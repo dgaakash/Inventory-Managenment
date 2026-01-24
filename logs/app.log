@@ -1,0 +1,2 @@
+2026-01-24 20:23:44,264 | ERROR | 'InventoryApp' object has no attribute 'db'
+2026-01-24 20:24:18,480 | INFO | MongoDB Connected
